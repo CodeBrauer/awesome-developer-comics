@@ -1,0 +1,25 @@
+name: Check links
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # 404 and 410 are the only failing status codes: bot protection, rate limits and server errors do not prove a dead link.
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --suggest
+            --accept-timeouts
+            --accept '100..=403,405..=409,411..=599'
+            --exclude '^https?://web\.archive\.org/'
+            README.md

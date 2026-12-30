@@ -13,7 +13,7 @@
 - [The coding love](https://thecodinglove.com/) - A bit of developer humor for your break.
 - [devRant](https://devrant.com/feed) - A fun community for developers to connect over code, tech & life as a programmer.
 - [DevMeme](https://devme.me) - Programming memes with search — find the joke by concept
-- [Geek&Poke](http://geek-and-poke.com/) - Some cartoons about coders.
+- [Geek&Poke](https://web.archive.org/web/20250511212243/https://geek-and-poke.com/) - Some cartoons about coders. (Web archive)
 - [Invisible Bread](http://invisiblebread.com/) - A webcomic that you'll enjoy if you like comics about things and stuff!
 - [OSNews Comics (FocusShift)](http://www.osnews.com/comics) - Comics focused on the news, but also making fun of users and ourselves.
 - [comicss](https://comicss.art/) - A webcomic about CSS. Coded in CSS.
